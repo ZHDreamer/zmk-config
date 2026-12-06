@@ -19,9 +19,11 @@
 / {
     combos {
         compatible = "zmk,combos";
-        COMBO(bkt, &pair_bkt, RB1 RB2, DEF, 50, 0)
-        COMBO(par, &pair_par, RB2 RB3, DEF, 50, 0)
-        COMBO(brc, &pair_brc, RB3 RB4, DEF, 50, 0)
-        COMBO(lgt, &pair_lgt, RM2 RM3, SYM, 50, 0)
+        COMBO(bkt, &pair_bkt, RT2 RT3, DEF, 50, 0)
+        COMBO(par, &pair_par, RM2 RM3, DEF, 50, 0)
+        COMBO(brc, &pair_brc, RB2 RB3, DEF, 50, 0)
+        COMBO(dqt, &pair_dqt, RB3 RB4, DEF, 50, 0)
+        COMBO(sqt, &pair_sqt, RB3 RB4, DEF, 50, 0)
+        COMBO(lgt, &pair_lgt, LB2 LB3, DEF, 50, 0)
     };
 };
